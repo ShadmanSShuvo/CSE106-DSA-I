@@ -1,0 +1,12 @@
+This problem can be solved using a dynamic programming approach. 
+Let dp[i][j] be the maximum value that can be obtained using the first i items and a knapsack of capacity j. 
+Then the recurrence relation is:
+
+dp[i][j] = max(dp[i - 1][j - k * w[i - 1]] + k * v[i - 1]) for 0 <= k * w[i - 1] <= j
+
+The idea is that we try all possible numbers of times to include item i-1 in the knapsack, 
+and take the maximum value obtained among all of these possibilities.
+
+1. To implement this in code, we can create a 2D dp array of size (n+1) x (W+1). 
+2. We can initialize dp[i][0] = 0 for all i and dp[0][j] = 0 for all j. 
+3. Then we can fill in the rest of the dp array using the recurrence relation above.

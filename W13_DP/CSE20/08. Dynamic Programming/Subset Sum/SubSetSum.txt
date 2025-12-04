@@ -1,0 +1,12 @@
+1. Sort the items in decreasing order value.
+2. Create a 2D DP table of size (items+1)*(capacity+1).
+3. For the fisrt row and the first column in the DP table,
+   all the cells should be initialized to 0. (This is because
+   you can't take any items if there aren't any items available
+   or there isn't capacity left in the subset.)
+4. Start from DP[1][1] and fill up all the cells upto DP[item][capacity]
+   using the recursive formula stated below:
+        if(j >= 1) dp[i][j] = max(dp[i - 1][j - 1] + items[i - 1].value, dp[i - 1][j]);
+        else dp[i][j] = dp[i - 1][j];
+        Here, j is the remaining capacity.
+5. DP[items+1][capacity+1] is our desired maximum value.

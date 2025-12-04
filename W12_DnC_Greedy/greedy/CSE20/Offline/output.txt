@@ -1,0 +1,6 @@
+Maximum number of customers that can be served: 4
+Selected intervals: 
+1 4
+5 7
+7 11
+12 14

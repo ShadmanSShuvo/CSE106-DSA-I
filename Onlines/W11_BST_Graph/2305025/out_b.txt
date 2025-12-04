@@ -1,0 +1,4 @@
+Height: 0
+Key 8 inserted into BST, BST (Default): (8:8)
+Height: 1
+Key 3 inserted into BST, BST (Default): (8:8 (3:3))

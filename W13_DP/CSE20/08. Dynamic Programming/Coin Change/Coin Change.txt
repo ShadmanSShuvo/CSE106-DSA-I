@@ -1,0 +1,12 @@
+1. Sort the coins in increasing order of value.
+2. Create a 1D DP table of size (money + 1).
+3. The first cell should be initialized to 0. (This is because
+   you don't need any coins if the amount of money is 0.)
+4. Start from DP[1] and fill up all the cells upto DP[money]
+   using the recursive formula stated below:
+        if(m >= coins[i]){
+                    if(numbers[m-coins[i]] + 1 < numbers[m])
+                        numbers[m] = numbers[m-coins[i]] + 1;
+        }
+        Here, m is the remaining money.
+5. DP[money + 1] is our desired maximum value.

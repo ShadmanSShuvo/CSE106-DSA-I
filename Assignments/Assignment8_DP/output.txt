@@ -1,0 +1,12 @@
+Enter first sequence: Enter second sequence: Enter match score: Enter mismatch penalty: Enter gap penalty: Global Alignment: 
+AGACTAGTTAC
+CGA--AGTT--
+
+Maximum Score: -3
+
+
+Local Alignment: 
+AGTT
+AGTT
+
+Maximum Score: 4
